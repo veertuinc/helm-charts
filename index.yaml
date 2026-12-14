@@ -2,6 +2,29 @@ apiVersion: v1
 entries:
   anka-build-cloud:
   - apiVersion: v2
+    appVersion: 1.52.3-5a9d8d20
+    created: "2026-12-14T15:58:25.901487327Z"
+    description: A Helm chart for running the Anka Build Cloud Controller and Registry
+      on Kubernetes
+    digest: a36be5ad1dd0d5bd4782e8ec5054df04ec95984c33371fc621ef227e72e1c8fe
+    home: https://veertu.com
+    icon: https://veertu.com/wp-content/uploads/2022/01/anka-monster-logo.png
+    keywords:
+    - virtualization
+    - macOS
+    - anka
+    - VMs
+    - mac
+    maintainers:
+    - email: support@veertu.com
+      name: Veertu Inc
+      url: https://veertu.com
+    name: anka-build-cloud
+    type: application
+    urls:
+    - https://github.com/veertuinc/helm-charts/releases/download/anka-build-cloud-1.52.3-5a9d8d20/anka-build-cloud-1.52.3-5a9d8d20.tgz
+    version: 1.52.3-5a9d8d20
+  - apiVersion: v2
     appVersion: 1.52.2-4c2e03d0
     created: "2026-11-26T21:41:34.661401612Z"
     description: A Helm chart for running the Anka Build Cloud Controller and Registry
@@ -599,4 +622,4 @@ entries:
     urls:
     - https://github.com/veertuinc/helm-charts/releases/download/anka-build-cloud-0.1.0/anka-build-cloud-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-26T21:41:34.661579425Z"
+generated: "2026-12-14T15:58:25.9017761Z"
