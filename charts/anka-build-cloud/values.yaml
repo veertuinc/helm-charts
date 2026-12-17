@@ -4,7 +4,7 @@
 
 controller:
   enabled: true
-  version: '1.52.3-5a9d8d20'
+  version: '1.53.0-b44a1cd1'
   image: 'veertu/anka-build-cloud-controller'
   replicaCount: 2
   ingressALBHostname: false
@@ -15,7 +15,7 @@ controller:
 
 registry:
   enabled: true
-  version: '1.52.3-5a9d8d20'
+  version: '1.53.0-b44a1cd1'
   image: 'veertu/anka-build-cloud-registry'
   replicaCount: 1
   volumeClaimUseEFS: false
